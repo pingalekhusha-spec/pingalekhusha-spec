@@ -37,8 +37,11 @@ A full-stack project focused on file management, backup creation, backup history
 
 - Java Full Stack Developer Virtual Internship – EduSkills Academy
 - GitHub Copilot Fundamentals – Microsoft
-
+  
 ### 📫 Connect With Me
+
+- **LinkedIn:** [Khushi Pingale](https://www.linkedin.com/in/khushi-pingale-1b16313a4/)
+- **GitHub:** [pingalekhusha-spec](https://github.com/pingalekhusha-spec)
 
 ### 📊 GitHub Activity
 

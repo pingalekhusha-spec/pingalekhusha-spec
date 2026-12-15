@@ -40,9 +40,11 @@ A full-stack project focused on file management, backup creation, backup history
 
 ### 📫 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/khushi-pingale-1b16313a4/
-- **GitHub:** https://github.com/pingalekhusha-spec
+### 📊 GitHub Activity
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pingalekhusha-spec&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pingalekhusha-spec&layout=compact&theme=tokyonight)
 ---
 
 ⭐ Thanks for visiting my profile!
